@@ -1,0 +1,5 @@
+__pycache__/
+bot/bot-state.json
+bot/gamma-cache.json
+.env
+*.key
